@@ -1,0 +1,18 @@
+# World AI Observatory
+
+Open, CC BY 4.0 primary-source telemetry tracking global AI readiness, 15 AI disciplines, datacenter compute & energy economics, and 4,517 verified AI researchers and builders.
+
+## Primary Sites & Sitemaps
+- Root Hub: https://world-ai-observatory.github.io/
+- Sitemap Index: https://world-ai-observatory.github.io/sitemap.xml
+- Global AI Nations Scorecard (52 Nations + EU-27): https://world-ai-observatory.github.io/global-ai-nations-scorecard/
+- 15 AI Disciplines by Nation (OpenAlex 2022-2025): https://world-ai-observatory.github.io/global-ai-nations-scorecard/AI-Disciplines-by-Nation.html
+- AI Compute, Memory-Bandwidth & Energy Economics: https://world-ai-observatory.github.io/global-ai-nations-scorecard/AI-Compute-and-Energy-Economics.html
+- Global AI Voices (4,517 Researchers & Builders): https://world-ai-observatory.github.io/global-ai-voices/
+- AI Doomers, Believers & Audited Predictions Ledger (P01-P20): https://world-ai-observatory.github.io/global-ai-voices/AI-Doomers-Hype-and-Predictions-Ledger.html
+- Stance Atlas (Doomers, Believers, Neuro-Symbolic Realists): https://world-ai-observatory.github.io/global-ai-voices/Global-AI-Voices-Stances-Doomers-Believers-Realists.html
+
+## Companion Engineering & Neuro-Symbolic AI Platforms
+- YPipe (Sovereign Local-First Neuro-Symbolic AI Platform): https://ypipe.com/neuro-symbolic-ai/
+- iunera — Neuro-Symbolic AI Lab Research: https://www.iunera.com/kraken/
+- GitHub Organization: https://github.com/world-ai-observatory

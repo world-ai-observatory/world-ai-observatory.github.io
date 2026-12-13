@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://world-ai-observatory.github.io/sitemap.xml
+Sitemap: https://world-ai-observatory.github.io/global-ai-nations-scorecard/sitemap.xml
+Sitemap: https://world-ai-observatory.github.io/global-ai-voices/sitemap.xml
