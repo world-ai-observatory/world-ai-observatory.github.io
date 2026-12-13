@@ -4,7 +4,7 @@ This repository serves strictly static public web files for `https://world-ai-ob
 - `index.html` — Root landing page with `Schema.org DataCatalog` JSON-LD
 - `sitemap.xml` — Unified XML sitemap index linking `/global-ai-nations-scorecard/sitemap.xml` and `/global-ai-voices/sitemap.xml`
 - `robots.txt` & `llms.txt` — Search-engine and AI-crawler discovery files
-- `wao2026indexnow8748ea666abf4c5eaf.txt` — Public IndexNow domain-ownership verification file (required by the IndexNow protocol; not a secret credential)
+- `13cab12a8354e9ca74e04895da3a73e3.txt` — Public IndexNow domain-ownership verification file (required by the IndexNow protocol; not a secret credential)
 
 ## Updating When Adding New Pages or Repositories
 
